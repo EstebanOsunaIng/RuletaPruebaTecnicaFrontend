@@ -1,0 +1,75 @@
+<div class="page-cvs">
+
+  
+  <h1>CVs List</h1>
+  
+  <div class="cvs-list">
+    <a href="#" routerLink="/dashboard/cvs/new">Crear nuevo CV</a>
+    
+    @if (loading) {
+    <div class="loading-container">
+      <p>Cargando CVs...</p>
+      <!-- Opcional: un spinner -->
+      <div class="spinner"></div>
+    </div>
+    }
+
+    @if (!loading && cvs.length > 0) {
+    
+    <table class="cv-table">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Apellido</th>
+      <th>Email</th>
+      <th>Teléfono</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (cv of cvs; track $index) {
+      <tr>
+        <td>{{ cv.nombre }}</td>
+        <td>{{ cv.apellido }}</td>
+        <td>{{ cv.email }}</td>
+        <td>{{ cv.telefono }}</td>
+        <td>
+          <button class="btn-view" (click)="toggleDetails(cv._id)">Ver más</button>
+          <button class="btn-view btn-delete" (click)="onDelete(cv.id)">Eliminar</button>
+        </td>
+      </tr>
+
+      @if (expandedId === cv._id) {
+        <tr class="expanded-row">
+          <td colspan="5">
+            <div>
+              <strong>Cédula:</strong> {{ cv.cedula }}<br>
+              <strong>Ciudad:</strong> {{ cv.ciudad }}<br>
+              <strong>Genero:</strong> {{ cv.genero }}<br>
+              <strong>Edad:</strong> {{ cv.edad }}<br>
+              <strong>Nivel Educativo:</strong> {{ cv.nivelEducativo }}<br>
+              <strong>Institución:</strong> {{ cv.institucion }}<br>
+              <strong>Título:</strong> {{ cv.titulo }}<br>
+              <strong>Año Graduación:</strong> {{ cv.anioGraduacion }}<br>
+              <strong>Empresa:</strong> {{ cv.empresa }}<br>
+              <strong>Cargo:</strong> {{ cv.cargo }}<br>
+              <strong>Funciones:</strong> {{ cv.funciones }}<br>
+              <strong>Años de experiencia:</strong> {{ cv.aniosExperiencia }}<br>
+              <strong>Habilidades:</strong> {{ cv.habilidades.join(', ') }}<br>
+              <strong>Idiomas:</strong> {{ cv.idiomas.join(', ') }}<br>
+            </div>
+          </td>
+        </tr>
+      }
+    }
+  </tbody>
+</table>
+
+    }
+    @if (!loading && cvs.length === 0) {
+    <div>
+      <h3>No hay CVs registrados</h3>
+    </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,138 @@
+ body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #0f111a;
+  color: #fff;
+} 
+
+/* Lado izquierdo con info e ilustración */
+ .login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+  background: #1c1f2a;
+  text-align: center;
+}
+
+.login-left h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #4fc3f7;
+}
+
+.login-left p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #c0c0c0;
+}
+
+.login-left img {
+  max-width: 80%;
+} 
+
+/* Lado derecho con form */
+ .login-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+}
+
+.login-right h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #4fc3f7;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #0f111a;
+}
+
+.input-group input::placeholder {
+  color: #c0c0c0;
+}
+
+.input-group input text {
+  color: #4fc3f7;
+  text-decoration: none;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #4fc3f7;
+  color: #0f111a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #38b0e0;
+  transform: scale(1.02);
+}
+
+.register-link {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.register-link a {
+  color: #4fc3f7;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+} 
+
+/* Responsive */
+ @media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+  .login-left, .login-right {
+    width: 100%;
+    padding: 2rem;
+  }
+  .login-left img {
+    max-width: 60%;
+  }
+}
+
+
+.input-group[_ngcontent-ng-c1907715666] input[_ngcontent-ng-c1907715666] {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    color: #00b0ff;
+} 
+
+
+

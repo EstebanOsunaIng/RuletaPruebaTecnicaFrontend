@@ -1,0 +1,35 @@
+<div class="register-wrapper">
+
+  <!-- Formulario a la izquierda -->
+  <div class="register-left">
+    <h2>Crear Cuenta</h2>
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+
+      <div class="input-group">
+        <input type="text" formControlName="username" placeholder="Nombre completo">
+      </div>
+
+      <div class="input-group">
+        <input type="email" formControlName="email" placeholder="Correo electrónico">
+      </div>
+
+      <div class="input-group">
+        <input type="password" formControlName="password" placeholder="Contraseña">
+      </div>
+
+      <button type="submit" class="btn-register">Registrarse</button>
+
+      <p class="login-link">
+        ¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- Información e ilustración a la derecha -->
+  <div class="register-right">
+    <h1>Bienvenido a TechCV</h1>
+    <p>Crea tu cuenta y administra tus CVs de manera fácil y rápida.</p>
+    
+  </div>
+
+</div>

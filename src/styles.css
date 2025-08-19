@@ -1,1 +1,174 @@
-/* You can add global styles to this file, and also import other style files */
+/* =======================
+   Global Reset & Base
+   ======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #0f111a; /* Fondo oscuro moderno */
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* =======================
+   Links
+   ======================= */
+a {
+  text-decoration: none;
+  color: #4fc3f7;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* =======================
+   Container
+   ======================= */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+/* =======================
+   Headings
+   ======================= */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* =======================
+   Buttons
+   ======================= */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #4fc3f7;
+  color: #0f111a;
+}
+
+.btn-primary:hover {
+  background-color: #00b0ff;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #272c3b;
+  color: #e0e0e0;
+}
+
+.btn-secondary:hover {
+  background-color: #3c4255;
+}
+
+/* =======================
+   Forms
+   ======================= */
+input, select, textarea {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  margin: 0.4rem 0 1rem 0;
+  border-radius: 8px;
+  border: none;
+  background-color: #1c1f2a;
+  color: #e0e0e0;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #4fc3f7;
+  background-color: #242936;
+}
+
+/* =======================
+   Tables
+   ======================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+table thead {
+  background-color: #272c3b;
+}
+
+table th, table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #3c4255;
+}
+
+table tbody tr:hover {
+  background-color: #1c1f2a;
+}
+
+/* =======================
+   Loading Spinner
+   ======================= */
+.loading-container {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #272c3b;
+  border-top: 6px solid #4fc3f7;
+  border-radius: 50%;
+  margin: 1rem auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+/* =======================
+   Cards
+   ======================= */
+.card {
+  background-color: #1c1f2a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* =======================
+   Footer
+   ======================= */
+footer {
+  background-color: #272c3b;
+  color: #e0e0e0;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
